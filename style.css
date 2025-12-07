@@ -1,0 +1,69 @@
+body {
+  background: #9ea1a7;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #2563eb;
+  font-size: 36px;
+}
+
+h2 {
+  color: #111827;
+  margin-top: 30px;
+}
+
+p {
+  font-size: 18px;
+  color: #374151;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+img {
+  margin-top: 20px;
+  border-radius: 20px;
+}
+
+a {
+  display: inline-block;
+  margin-top: 20px;
+  text-decoration: none;
+  color: white;
+  background: #2563eb;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+#todoList {
+  list-style: none;
+  padding: 0;
+  max-width: 300px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+#todoList li {
+  background: white;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#todoList li.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
